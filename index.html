@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Week Celebration</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <h1>Valentine's Week: 7 Days of Love</h1>
+        <p>Celebrate love, joy, and affection with these special days!</p>
+    </header>
+
+    <!-- Days of the Week Section -->
+    <div class="days-container">
+        <div class="day" id="rose-day">
+            <a href="#" onclick="showDetails('rose-day-details')">
+                <h2>Rose Day (7th February) 🌹</h2>
+                <p>Rose Day symbolizes love, affection, and friendship.</p>
+            </a>
+        </div>
+
+        <div class="day" id="propose-day">
+            <a href="#" onclick="showDetails('propose-day-details')">
+                <h2>Propose Day (8th February) 💍</h2>
+                <p>Propose Day is about confessing your love.</p>
+            </a>
+        </div>
+
+        <div class="day" id="chocolate-day">
+            <a href="#" onclick="showDetails('chocolate-day-details')">
+                <h2>Chocolate Day (9th February) 🍫</h2>
+                <p>Chocolate is a symbol of sweetness and love.</p>
+            </a>
+        </div>
+
+        <div class="day" id="teddy-day">
+            <a href="#" onclick="showDetails('teddy-day-details')">
+                <h2>Teddy Day (10th February) 🧸</h2>
+                <p>Teddy bears represent care and warmth.</p>
+            </a>
+        </div>
+
+        <div class="day" id="promise-day">
+            <a href="#" onclick="showDetails('promise-day-details')">
+                <h2>Promise Day (11th February) 🤝</h2>
+                <p>On Promise Day, make promises to your loved ones.</p>
+            </a>
+        </div>
+
+        <div class="day" id="hug-day">
+            <a href="#" onclick="showDetails('hug-day-details')">
+                <h2>Hug Day (12th February) 🤗</h2>
+                <p>Hugs symbolize love and warmth.</p>
+            </a>
+        </div>
+
+        <div class="day" id="kiss-day">
+            <a href="#" onclick="showDetails('kiss-day-details')">
+                <h2>Kiss Day (13th February) 💋</h2>
+                <p>Kiss Day represents closeness and intimacy.</p>
+            </a>
+        </div>
+
+        <div class="day" id="valentines-day">
+            <a href="#" onclick="showDetails('valentines-day-details')">
+                <h2>Valentine's Day (14th February) ❤️</h2>
+                <p>Valentine's Day is the ultimate celebration of love.</p>
+            </a>
+        </div>
+    </div>
+
+    <!-- Details Modal -->
+    <div id="details-modal" class="details-modal">
+        <div class="details-content">
+            <span class="close" onclick="closeDetails()">&times;</span>
+            <div id="details-content-container"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 All Rights Reserved. Happy Valentine's Week!</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,221 @@
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Importing Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Body and Global Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #ffb3c1, #ffedf1);
+    /* Soft gradient for a dreamy effect */
+    color: #333;
+    padding: 20px;
+    line-height: 1.6;
+    background-image: url('https://www.transparenttextures.com/patterns/white-diamond.png');
+    background-size: cover;
+}
+
+/* Header styles */
+header {
+    text-align: center;
+    background-color: #ff8da1;
+    /* Soft, romantic pink */
+    padding: 40px;
+    border-radius: 20px;
+    color: white;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+    position: relative;
+}
+
+header h1 {
+    font-size: 2rem;
+    font-weight: 600;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 2px;
+    color: white;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    /* Soft text shadow for elegance */
+}
+
+header p {
+    font-size: 1.3rem;
+    font-weight: 300;
+    margin-top: 10px;
+}
+
+/* Floating hearts animation */
+header:before {
+    content: "❤️";
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2.5rem;
+    animation: float-hearts 4s infinite alternate;
+}
+
+@keyframes float-hearts {
+    0% {
+        transform: translateY(0);
+    }
+
+    100% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Days Section */
+.days-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* Day Box */
+.day {
+    background-color: #ffe4e1;
+    /* Soft blush pink */
+    padding: 25px;
+    border-radius: 15px;
+    width: 280px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 2px solid #ff8da1;
+    /* Light pink border */
+    position: relative;
+}
+
+.day:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Day Title */
+.day h2 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #ff6b81;
+    /* Romantic red color */
+    font-family: 'Poppins', sans-serif;
+    animation: fadeIn 1s ease-out;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    /* Soft shadow for emphasis */
+}
+
+/* Fade-In effect for day titles */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Day Text */
+.day p {
+    font-size: 1.1rem;
+    font-weight: 300;
+    color: #555;
+    line-height: 1.5;
+    margin-top: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Footer styles */
+footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #ff8da1;
+    color: white;
+    margin-top: 50px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    font-size: 1.3rem;
+    position: relative;
+}
+
+/* Footer text shadow */
+footer p {
+    font-weight: 300;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Add a slight glow effect to the footer */
+footer:hover {
+    transform: scale(1.03);
+}
+
+/* Add heart icon in footer */
+footer:before {
+    content: "❤️";
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.8rem;
+    animation: float-hearts 4s infinite alternate;
+}
+
+/* Subtle animation for footer */
+footer p:hover {
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+}
+
+/* Modal Styles */
+.details-modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.details-content {
+    background-color: #fff;
+    margin: 15% auto;
+    padding: 20px;
+    border-radius: 5px;
+    width: 80%;
+    max-width: 700px;
+}
+
+.close {
+    color: #aaa;
+    font-size: 28px;
+    font-weight: bold;
+    float: right;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.details-content h2 {
+    margin-top: 0;
+}
+
+/* Optional: Add image and video styles */
+.details-content img,
+.details-content video {
+    max-width: 100%;
+    height: auto;
+}
